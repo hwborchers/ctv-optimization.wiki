@@ -4,8 +4,14 @@
 
 ### November
 
-A new version 2017-11-16 of the OTV has been sent to CRAN;
+A new version 2017-11-16 of the OTV has been sent to CRAN;  
 Achim Zeileis found a small, but irritating fault and corrected it himself.
+
+The OTV has its own repository now on Github.  
+Of course, the official Internet host will be CRAN, all changes have to be transferred to CRAN.
+
+I told Achim Zeileis that I will give up my job as a maintainer of the OTV by mid of next year.  
+Stephan Theussl will return as one of the maintainers, a second maintainer has to be found.
 
 ## To Do List
 
@@ -50,7 +56,7 @@ Here is a list of activities I have done during the last three years while editi
   Julia, SciLua, or MATLAB (esp. Julia is a valuable resource);
 
 - the most important new aspect during the last years: convex optimization -- 
-  requiring the maintainer to dig deeper into this new field.
+  requiring the maintainer to dig deeper into this exciting field.
 
 - answer requests for reviews for the R-Journal or the Journal for statistical
   software; at least know who could be contacted to act as reviewer.
