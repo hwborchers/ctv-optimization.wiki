@@ -1,12 +1,59 @@
 # Diary for the Optimization Task View
 
-### November 2017
+## 2017
 
-Neu aufnehmen: *optimization*  
-Neu einordnen: *copulaedas*
+### November
 
-GitHub:
+A new version 2017-11-16 of the OTV has been sent to CRAN;
+Achim Zeileis found a small, but irritating fault and corrected it himself.
+
+## To Do List
+
+* To be considered: *optimization*
+* To be recategorized: *copulaedas*
+
+* Check package *ucminf* for unfortunate instabilities in the 'maxstep' option;
+  if necessary, discuss with the package maintainer.
+
+Packages on GitHub only:
 - [ompr](https://github.com/dirkschumacher/ompr) [now on CRAN]
 - [rcbc](https://github.com/dirkschumacher/rcbc)
 - [taoR](https://github.com/jtilly/taoR)
 
+
+## Possible Tasks for a Task View Maintainer
+
+Here is a list of activities I have done during the last three years while editing and maintaining the Optimization Task View (OTV) in sole responsibility. Not all of then are truly required for maintenance.
+
+- answering inquiries and suggestions on the task view mailing list; that can
+  mean discussions why a package is not in OTV, or maybe why it should included
+  in another TV;
+
+- once a month scan on CRAN the list of new or renewed packages;
+
+- if a new package is to be included with the OTV, shortly check documentation
+  and examples, if necessary contact the author to clarify things or propose
+  changes (authors are mostly happy when being contacted for their packages);
+
+- Once every six months, search Github for new R optimization packages, and
+  if necessary, contact the authors why these are not not on CRAN (support them
+  in their interaction with CRAN administrators);
+
+- rethink the structure and classification of the task view once a year;
+  reorganization can be very time-consuming; check package classification
+  according to AMS (this is actually overdue);
+
+- stay in contact with other R developers of optimization packages throughout
+  the year, giving and receiving infos about new trends;
+
+- from time to time check optimization facilities in other systems like Python,
+  Julia, SciLua, or MATLAB (esp. Julia is a valuable resource);
+
+- the most important new aspect during the last years: convex optimization -- 
+  requiring the maintainer to dig deeper into this new field.
+
+- answer requests for reviews for the R-Journal or the Journal for statistical
+  software; at least know who could be contacted to act as reviewer.
+
+- etc. (I may have forgotten some smaller tasks, like interacting with Achim
+  Zeileis, if there is a syntax error in your new version of the task view.)
