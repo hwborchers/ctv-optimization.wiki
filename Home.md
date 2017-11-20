@@ -4,16 +4,28 @@
 
 ### November
 
-A new version 2017-11-16 of the OTV has been sent to CRAN;  
-Achim Zeileis found a small, but irritating fault and corrected it himself.
+*2017-11-20* Balasubramanian Narasimhan: **CVXR now on CRAN**
 
-The OTV has its own repository now on Github.  
-Of course, the official Internet host will be CRAN, all changes have to be transferred to CRAN.
+> It's been a while and I am happy to report that the CVXR project has now come to fruition and is now on CRAN.  
+  (Binaries for Windows and Macs will appears on CRAN's schedule, of course.)  
+  We also have a number of examples at https://cvxr.rbind.io  
+  Also forgot to mention our paper:  
+  https://web.stanford.edu/~boyd/papers/cvxr_paper.html
 
-I told Achim Zeileis that I will give up my job as a maintainer of the OTV by mid of next year.  
-Stephan Theussl will return as one of the maintainers, a second maintainer has to be found.
+*2017-11-16* A new version of the OTV has been sent to CRAN;  
+
+* Achim Zeileis found a small, but irritating fault and corrected it himself.
+* The OTV has its own repository now on Github.  
+  Of course, the official Internet host will be CRAN, all changes have to be transferred to CRAN.
+
+*2017-11-16* Informed Achim Zeileis
+
+* I told Achim Zeileis that I will give up my job as a maintainer of the OTV by mid of next year.  
+  Stephan Theussl will return as one of the maintainers, a second maintainer has to be found.
 
 ## To Do List
+
+* **Urgent**: Include CVXR in the OTV
 
 * To be considered: *optimization*
 * To be recategorized: *copulaedas*
