@@ -4,7 +4,15 @@
 
 ### November
 
-*2017-11-20* Balasubramanian Narasimhan: **CVXR now on CRAN**
+*2017-11-28* New version of the OTV
+
+* Added CVXR to the 'infrastructure' section, copying the description and adding a hint to CVX.
+* Shortened the corresponding entries for 'optimx' and 'ROI'. 
+  Actually, 'optimx' has been replaced by 'optimr' (and 'optimrx').
+* The packages 'Rcgmin' and 'Rvmmin' have been moved to the "General Purpose Solvers" section;
+  package 'Rtnmin' (which was not mentioned before) has been added there.
+
+*2017-11-20* Balasubramanian Narasimhan: **CVXR now on CRAN** (e-mail to me)
 
 > It's been a while and I am happy to report that the CVXR project has now come to fruition and is now on CRAN.  
   (Binaries for Windows and Macs will appears on CRAN's schedule, of course.)  
@@ -24,8 +32,6 @@
   Stephan Theussl will return as one of the maintainers, a second maintainer has to be found.
 
 ## To Do List
-
-* **Urgent**: Include CVXR in the OTV
 
 * To be considered: *optimization*
 * To be recategorized: *copulaedas*
