@@ -36,6 +36,8 @@
 * To be considered: *optimization*
 * To be recategorized: *copulaedas*
 
+* Remove "Comparison of some heuristic optimization methods" from the Related Links as it is too old (2012) and not really valid anymore.
+
 * Check package *ucminf* for unfortunate instabilities in the 'maxstep' option;
   if necessary, discuss with the package maintainer.
 
