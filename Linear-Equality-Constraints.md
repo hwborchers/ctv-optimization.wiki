@@ -1,9 +1,5 @@
 # Linear Equality Constraints
 
-author: "Hans W. Borchers"
-date: "December 11, 2017"
-
-
 If there are only *linear equality* constraints there is a 'trick' 
 from linear algebra that will enable this problem to be solved
 without constraints at all, even if the objective function itself is
