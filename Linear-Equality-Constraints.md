@@ -1,4 +1,4 @@
-# Linear Equality Constraints
+## Linear Equality Constraints
 
 If there are only *linear equality* constraints there is a 'trick' 
 from linear algebra that will enable this problem to be solved
