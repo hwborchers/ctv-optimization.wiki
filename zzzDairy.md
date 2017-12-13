@@ -26,11 +26,6 @@
 * The OTV has its own repository now on Github.  
   Of course, the official Internet host will be CRAN, all changes have to be transferred to CRAN.
 
-*2017-11-16* Informed Achim Zeileis
-
-* I told Achim Zeileis that I will give up my job as a maintainer of the OTV by mid of next year.  
-  Stephan Theussl will return as one of the maintainers, a second maintainer has to be found.
-
 ## To Do List
 
 * To be considered: *optimization*
