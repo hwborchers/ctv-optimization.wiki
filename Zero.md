@@ -1,8 +1,18 @@
 # Diary for the Optimization Task View
 
-## 2017
+## 2018
 
-### November
+*2018-02-22* New Version of the OTV
+
+- Added the following packages to the task view:
+    - lsei
+    - Dykstra
+    - rosqp
+    - mlrMBO
+    - RcppNumerical
+    - hydromad
+
+## 2017
 
 *2017-11-28* New version of the OTV
 
