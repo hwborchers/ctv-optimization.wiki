@@ -4,13 +4,17 @@
 
 *2018-02-22* New Version of the OTV
 
-- Added the following packages to the task view:
-    - lsei
-    - Dykstra
-    - rosqp
-    - mlrMBO
-    - RcppNumerical
-    - hydromad
+Added the following (mostly new) packages to the task view:
+- lsei -- Solving Least Squares or Quadratic Programming Problems under Equality/Inequality Constraints
+- Dykstra -- Quadratic Programming using Cyclic Projections
+- rosqp -- Quadratic Programming Solver using the 'OSQP' Library
+- mlrMBO -- A Toolbox for Model-Based Optimization of Expensive Black-Box Functions
+- RcppNumerical -- 'Rcpp' Integration for Numerical Computing Libraries
+- hydromad -- Hydrological Model Assessment and Development
+
+*2018-01-26*
+
+Removed the link to "Comparison of some heuristic optimization methods" from the year 2012.
 
 ## 2017
 
