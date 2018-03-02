@@ -2,6 +2,11 @@
 
 ## 2018
 
+*2018-03-02* New Version of the OTV
+
+- Added package *nlsr* and noted *nlmrt* as being now-deprecated.
+- Introduced anchors for all sections and subsections.
+
 *2018-02-22* New Version of the OTV
 
 Added the following (mostly new) packages to the task view:
