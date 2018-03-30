@@ -6,6 +6,6 @@ With these package, R can be considered to be a platform for solving all kinds o
 
 ## Tipps and Tricks
 
-The pages on this site will provide different tips and tricks for solving special optimization problems, like optimizing nonlinear functions under linear equality constraints only, or minimizing a special class of non-smooth functions, etc.
+The pages on this site will provide different tips and tricks for solving special optimization problems.
 
   
